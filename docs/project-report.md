@@ -1,0 +1,11 @@
+# Project 075 report
+
+Built an independent local RAG CLI that ingests a bounded synthetic corpus, creates stable chunks and genuine MiniLM embeddings, retrieves cosine-ranked evidence, constructs bounded context and obtains structured answers from a real Qwen2.5-0.5B Q4_K_M model through an owned local Ollama runtime. The application checks source IDs and verbatim quotes, exposes explicit answer/abstention/rejection states and retains raw runtime evidence.
+
+The first frozen ten-case evaluation retrieved 9/9 gold document links and matched 5/10 fixed fact/abstention rubrics. Eight of ten proposals passed citation provenance; two were rejected for non-verbatim extra quotes. Required explicit abstention was 0/3: one unsupported guarantee was fabricated, one missing-price answer used the wrong abstention flag, and one answer selected a side of a contradiction. Mean observed request latency was 3.200086 seconds across ten sequential local calls, excluding runtime/index setup and teardown. The complete cases and three separate development attempts are preserved.
+
+The engineering result is a reproducible evidence path and an honest separation of runtime/software verification from weak model quality. Correct retrieval did not ensure a correct answer, and valid citations did not guarantee support for every claim. The tiny synthetic sample does not establish production accuracy or general injection resistance. No held-out labels or model settings were changed after the first evaluation.
+
+Draft résumé evidence: “Built a local RAG CLI combining verified MiniLM embeddings and quantized Qwen inference with bounded prompts and citation checks; evaluated ten frozen cases, recovered 9/9 relevant document links, documented 5/10 fact/rubric matches and retained abstention and quote-validation failures.” This is a draft accomplishment statement, not a claim of reliable production answer quality or completed personal learning.
+
+Personal documentation review, source walkthrough and independent practice remain pending. The reserved challenge is to add reranking and compare retrieval and answer quality using the same frozen cases; it is unimplemented. Publication, CI, packaging and live portfolio verification are documented separately in the sealed release evidence.

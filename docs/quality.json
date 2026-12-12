@@ -1,0 +1,96 @@
+{
+  "source_sha256": {
+    ".github/workflows/ci.yml": "a74b0ca10ce0b0d1571507fd252c86256009453ed9aaa61bd4952159a2c35729",
+    ".gitignore": "031914d047f9db31009b9d492900530754199fc650bfb03579e9735ea6e4187f",
+    "MANIFEST.in": "9e713234befe015a55f27539404b62083901d4c51d39a6cbd674c450ecb042f8",
+    "localrag/__init__.py": "bf4947d26835c6aaa32bbb989483e0bb51babbc28189a4626fc85a038867e5f0",
+    "localrag/__main__.py": "b86df8444e2713c4693e2d4c92be99860628655792996964b0b28fd4d1917655",
+    "localrag/data/cases.json": "e5ffc86c4025a650ef459f4577087cef36cb97fd793f1d63b7bce78c63681ad0",
+    "localrag/data/corpus.json": "6c4569240bb97c1fcbb8f8833cdd9e03bb48fef0451f2af1d055033ec171e520",
+    "localrag/demo.py": "3ccf4a9208f49a61d6ba099b14721b0535c782ea7b82df20ac3e0bdecb071449",
+    "localrag/embedding-provenance.json": "4291194c30671eecda22393fdd19e9cd96dda3a8400f0066cd85039ed9cb1f65",
+    "localrag/encoder.py": "5775a1d894b0be244dc6e68c921a312bca3fe86db282decec244af7656628546",
+    "localrag/evaluation.py": "043c2c48ce2288a5dc9e04116082a3e43a82d358c0ea25437ef3d87c4a98c141",
+    "localrag/llm-provenance.json": "7efdef04b0eea338bc1a1293e015879d2ad2957c7213fe446d6ded9c93a11a3f",
+    "localrag/llm.py": "3ead3887fd18cbd0b13b4f7341166554748dafc32b5cb5863accb77460d84fa2",
+    "localrag/pipeline.py": "1c1ad20238350a13057ab3752671aeb2f6eb6e8e940f6173917f845fd1a53c28",
+    "localrag/retrieval.py": "53913750b28da6486feb49b4a8a624cc9efe5018ccb525d8774946f2591ec6e0",
+    "localrag/runtime.py": "8bed023bac9ff6456fd30891983df31baea116bdb7c2f975b7de2d105f644add",
+    "pyproject.toml": "5fa5b328e1fcb7e8b5df0ce57de08cc05f59d4306f3afaa3f175c5b759272130",
+    "requirements-dev.in": "69581b0d75faedd22b43bbf3518803087814978d94e39649116da045e0135872",
+    "requirements-dev.txt": "fc9e6b35ea195ecc0ec4fc36ce3bbee7275b1ea1ebded076bd695c77ce57b280",
+    "requirements-runtime.in": "1ac0354d12ef438ca138b65b2c2f189325ab8fc3639861ea8e459d0f1d59c8f5",
+    "requirements-runtime.txt": "7ce84aa4bf57f4265c0e78b89e057ac3dc2f160733cc05476429c843e7661299",
+    "scripts/ci_verify.py": "e333aa3c7a4857f34eb77279d7bb74a129fab41285574b570d1034d804c95d21",
+    "scripts/demo.py": "a87bb8cc59b7bee41df4d8bdc406c8c2e3e52e37062d3691a99e8d402d4b9452",
+    "scripts/setup_runtime.py": "5be2343f96fcd7345f6e35aa2c49d70c5263814069335fe7a90d1d695bc33212",
+    "scripts/verify_wheel.py": "9fda8be039ef4bf7e53ec03647da6c70788c37ff550e475358516fda60f2a3cf",
+    "scripts/with_runtime.py": "12585304ac26a1497d22b69ec1a77b508acd41a8e5a4b74b9141a0ee6ddadd36",
+    "tests/test_cli.py": "73bdd1bb583e3b0571025892d557083f10654962c1136755a2b71e59cfd50464",
+    "tests/test_encoder.py": "40c1a3087f6fe7d2194f600c4cef94b86425a686af79c07af8f3366c948bba02",
+    "tests/test_llm.py": "7061523976bb4563a72608b53528c92c69599b5f947c94f06d7b48a594108e44",
+    "tests/test_pipeline.py": "3c72c83a93d92140a15de514d7920fbe670da69f85617430a09f10c6ed3a317a",
+    "tests/test_retrieval.py": "b78b732c2d43c22b7dd21873bcd9e9041000865328497a7d69546bb50b9589dc"
+  },
+  "status": "PASS",
+  "checks": {
+    "lint": {
+      "exit_code": 0
+    },
+    "format": {
+      "exit_code": 0
+    },
+    "tests": {
+      "exit_code": 0
+    },
+    "dependency-consistency": {
+      "exit_code": 0
+    },
+    "audit": {
+      "exit_code": 0
+    },
+    "build": {
+      "exit_code": 0
+    },
+    "installed-wheel": {
+      "exit_code": 0
+    }
+  },
+  "tests": {
+    "tests": 170,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "covered_lines": 933,
+    "num_statements": 1137,
+    "percent_covered": 80.02585649644473,
+    "percent_covered_display": "80",
+    "missing_lines": 204,
+    "excluded_lines": 0,
+    "percent_statements_covered": 82.05804749340369,
+    "percent_statements_covered_display": "82",
+    "num_branches": 410,
+    "num_partial_branches": 51,
+    "covered_branches": 305,
+    "missing_branches": 105,
+    "percent_branches_covered": 74.39024390243902,
+    "percent_branches_covered_display": "74"
+  },
+  "audit": {
+    "distributions": 67,
+    "findings": 0
+  },
+  "packaging": {
+    "status": "PASS",
+    "python": "3.12.2",
+    "platform": "macOS-26.7.4-arm64-arm-64bit",
+    "wheel_sha256": "7dc36195360bf2656379b45698074b677c6a3bacf41ee7d3e4701decf9c43677",
+    "source_archive_sha256": "f37208ecd0ea807e416c7b00dd17ecb17092587f703ee1c62de54599892fdcb7",
+    "source_archive_contents_verified": true,
+    "imported_from_installed_environment": true,
+    "demo_passed": true,
+    "temporary_environment_removed": true
+  }
+}

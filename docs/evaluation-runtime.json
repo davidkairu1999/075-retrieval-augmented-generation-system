@@ -1,0 +1,24 @@
+{
+  "runtime": "Ollama",
+  "version": "0.40.19",
+  "owned_port": 11475,
+  "ready": true,
+  "imported_manifest_sha256": "84f107d39b038ce1e021216052934265bfb1350719594f1b06d8aa4f0b3dcdf8",
+  "quantization": "Q4_K_M",
+  "model": "project100-qwen075:latest",
+  "tokenizer": "Qwen2 embedded GGUF, covered by verified weight hash",
+  "configuration": {
+    "context": 2048,
+    "parallel": 1,
+    "cloud": false,
+    "raw_prompts_logged": false
+  },
+  "child_exit_code": 0,
+  "cleanup": {
+    "owned_process_exited": true,
+    "owned_listener_closed": true,
+    "ephemeral_keys_removed": true,
+    "existing_local_keys_changed": false
+  },
+  "scope": "Actual owned-wrapper lifecycle receipt after the development/held-out run; artifact local paths omitted from this public summary. Persistent verified caches retained. This is not a snapshot of unrelated model servers or global identity state."
+}

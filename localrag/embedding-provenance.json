@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "upstream": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "license": "Apache-2.0",
+  "redistribution": "Preserve upstream Apache-2.0 license and attribution if redistributing. Weights are downloaded separately and excluded from this repository.",
+  "files": [
+    {
+      "local_path": "model.onnx",
+      "upstream_path": "onnx/model.onnx",
+      "bytes": 90405214,
+      "sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"
+    },
+    {
+      "local_path": "tokenizer.json",
+      "upstream_path": "tokenizer.json",
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    }
+  ],
+  "runtime": {
+    "python": "3.12",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "provider": "CPUExecutionProvider",
+    "intra_op_threads": 1,
+    "inter_op_threads": 1
+  },
+  "inference": {
+    "dimension": 384,
+    "quantization": "none; FP32 ONNX",
+    "pooling": "attention-mask-weighted mean, followed by L2 normalization",
+    "maximum_tokens_including_special_tokens": 256,
+    "batch_size": 8,
+    "maximum_texts_per_call": 512,
+    "maximum_characters_per_text": 8192,
+    "remote_custom_code": false,
+    "network_during_inference": false,
+    "automatic_download_during_inference": false
+  },
+  "source_configuration": {
+    "sentence_bert_config": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+    "pooling_config": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+    "limitation": "English sentence encoder trained upstream on general sentence pairs; synthetic retrieval results do not establish general-domain relevance. Long inputs are truncated at the documented token boundary."
+  }
+}
